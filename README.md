@@ -2,6 +2,7 @@
 
 > [!WARNING]
 > This fork is DEPRECATED and will no longer be maintained.
+> Please DO NOT make your mod with this!!!!
 > I recommend using either [Troll Engine](https://github.com/riconuts/fnf-troll-engine) or [FunkinGodot](https://github.com/cherrythecool/FunkinGodot/)
 
 ![Repo Size](https://img.shields.io/github/repo-size/Vortex2Oblivion/LeatherEngine) ![Open Issues](https://badgen.net/github/open-issues/Vortex2Oblivion/LeatherEngine) ![License](https://badgen.net/badge/license/GPL-3.0/green)
